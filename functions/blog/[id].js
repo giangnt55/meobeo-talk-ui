@@ -10,7 +10,7 @@
  */
 
 const API_BASE_URL = 'https://meobeo-talk-api-660036583086.asia-southeast1.run.app/api/v1';
-const SITE_URL = 'https://meowmuc.com';
+const SITE_URL = 'https://blog.meowmuc.com';
 const DEFAULT_IMAGE = `${SITE_URL}/logo/img-totuong.jpg`;
 
 // ─── Bot User-Agent detection ───────────────────────────────────────────────
@@ -63,7 +63,7 @@ function buildOgHtml({ title, description, image, url, author, publishedTime }) 
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta property="twitter:domain" content="meowmuc.com" />
+  <meta property="twitter:domain" content="blog.meowmuc.com" />
   <meta property="twitter:url" content="${esc(url)}" />
   <meta name="twitter:title" content="${esc(title)}" />
   <meta name="twitter:description" content="${esc(description)}" />

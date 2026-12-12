@@ -164,7 +164,7 @@ const ProfileTab: React.FC = () => {
                                         className="w-full bg-slate-50 dark:bg-slate-800/50 border-slate-200 dark:border-slate-700 rounded-xl pl-10 pr-4 py-3 focus:ring-primary focus:border-primary transition-all text-sm text-slate-900 dark:text-slate-100"
                                         placeholder="Link Website"
                                         type="text"
-                                        defaultValue="https://meowmuc.com/journal"
+                                        defaultValue="https://blog.meowmuc.com/journal"
                                     />
                                 </div>
                                 <div className="relative">

@@ -52,7 +52,7 @@ export const MemoryDetailPage: React.FC = () => {
         title={memory.title}
         description={memory.content.substring(0, 160)}
         image={memory.images?.[0]}
-        url={`https://meobeo-talk-ui.pages.dev/memories/${memory.id}`}
+        url={`https://blog.meowmuc.com/memories/${memory.id}`}
         type="article"
       />
 

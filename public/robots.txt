@@ -6,4 +6,4 @@ Disallow: /settings/
 Disallow: /verify-email
 Disallow: /welcome
 
-Sitemap: https://meowmuc.com/sitemap.xml
+Sitemap: https://blog.meowmuc.com/sitemap.xml

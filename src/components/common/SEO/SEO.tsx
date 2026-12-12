@@ -12,7 +12,7 @@ interface SEOProps {
 }
 
 const SITE_NAME = 'MeowMuc';
-const SITE_URL = 'https://meowmuc.com';
+const SITE_URL = 'https://blog.meowmuc.com';
 
 const DEFAULT_SEO = {
     title: `${SITE_NAME} – Viết blog, lưu kỷ niệm, tạo hành trình ký ức`,
@@ -74,7 +74,7 @@ export const SEO: React.FC<SEOProps> = ({
 
             {/* Twitter Meta Tags */}
             <meta name="twitter:card" content="summary_large_image" />
-            <meta property="twitter:domain" content="meowmuc.com" />
+            <meta property="twitter:domain" content="blog.meowmuc.com" />
             <meta property="twitter:url" content={seo.url} />
             <meta name="twitter:title" content={seo.title} />
             <meta name="twitter:description" content={seo.description} />
